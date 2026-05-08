@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.pytest_tmp/
+pytest-cache-files-*/
+component1_nih_eb594ru_/
+# Jupyter
+.ipynb_checkpoints/
+
+# Local env
+.env
+
+# Artifacts
+outputs/
+logs/
+
+# Data and checkpoints
+data/raw/*
+data/interim/*
+data/processed/*
+data/splits/*
+data/cache/*
+checkpoints/sam/*
+checkpoints/medsam/*
+checkpoints/txv/*
+checkpoints/baseline/*
+checkpoints/reports/*
+
+# Component 1 adapters + training history live in the repo for baseline
+# reproducibility, but the 361 MB full snapshot and 2 MB resume snapshot do not.
+checkpoints/component1/*.pt
+checkpoints/component1/last_*.pt
+
+# Keep placeholder files
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/splits/.gitkeep
+!data/cache/.gitkeep
+!checkpoints/sam/.gitkeep
+!checkpoints/medsam/.gitkeep
+!checkpoints/txv/.gitkeep
+!checkpoints/baseline/.gitkeep
+!checkpoints/reports/.gitkeep
+
+# .claude
